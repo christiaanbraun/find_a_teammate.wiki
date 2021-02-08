@@ -1,10 +1,10 @@
 # Onderzoek
 Vooral onderzoek gedaan naar hoe de terminal werkt. Hier zijn de gebruikte links:
-https://linuxize.com/post/bash-append-to-file/
-https://react.design/terminal
-https://stackoverflow.com/questions/17189237/how-can-i-write-and-append-using-echo-command-to-a-file
-https://stackoverflow.com/questions/31712946/print-specific-lines-of-a-file-in-terminal
-https://unix.stackexchange.com/questions/45676/how-do-i-remove-a-directory-and-all-its-contents
+* https://linuxize.com/post/bash-append-to-file/
+* https://react.design/terminal
+* https://stackoverflow.com/questions/17189237/how-can-i-write-and-append-using-echo-command-to-a-file
+* https://stackoverflow.com/questions/31712946/print-specific-lines-of-a-file-in-terminal
+* https://unix.stackexchange.com/questions/45676/how-do-i-remove-a-directory-and-all-its-contents
 
 # Concept
 Een webapplicatie waarin gebruikers mensen kunnen vinden om mee te gamen, speciaal voor Call of Duty.
