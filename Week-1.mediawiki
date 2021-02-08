@@ -20,5 +20,5 @@ Wanneer ik een nep account tegenkom, wil ik deze kunnen blokkeren/rapporteren, z
 Wanneer de app een match heeft voor mij, wil ik een pop-up krijgen als ik in de app ben, zodat ik meteen met diegene kan gaan c
 
 # Requirements List
-        - Like functie
-        - Notificaties/micro-interactions 	
+* Like functie
+* Notificaties/micro-interactions 	
