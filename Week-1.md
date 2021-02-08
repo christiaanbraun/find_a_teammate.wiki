@@ -17,11 +17,8 @@ Wanneer ik een berichtje ontvang, wil ik een hiervan notificatie ontvangen, zoda
 
 Wanneer ik een nep account tegenkom, wil ik deze kunnen blokkeren/rapporteren, zodat dit account mij niet lastig valt.
 
-Wanneer de app een match heeft voor mij, wil ik een pop-up krijgen als ik in de app ben, zodat ik meteen met diegene kan gaan c
+Wanneer de app een match heeft voor mij, wil ik een pop-up krijgen als ik in de app ben, zodat ik meteen met diegene kan gaan chatten
 
 # Requirements List
 * Like functie
 * Notificaties/micro-interactions 	
-
-# Wireflow
-<img src="christiaanbraun/matching_application_bloktech/blob/main/images/IMG_2973.jpg" width:"400px"/>
