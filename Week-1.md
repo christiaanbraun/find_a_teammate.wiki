@@ -9,9 +9,8 @@ Vooral onderzoek gedaan naar hoe de terminal werkt. Hier zijn de gebruikte links
 # Concept
 Een webapplicatie waarin gebruikers mensen kunnen vinden om mee te gamen, speciaal voor Call of Duty.
 
-# Job Story
-## Job Stories:
-### Wanneer ik een persoon like, wil ik feedback krijgen, zodat ik weet dat mijn actie geregistreerd is.
+# Job Stories:
+### Wanneer ik een persoon geliked heb en diegene vindt mij ook leuk, wil ik dat in mijn scherm zien, zodat ik met diegene kan gaan chatten.
 
 Wanneer ik een berichtje ontvang, wil ik een hiervan notificatie ontvangen, zodat ik kan antwoorden.
 
@@ -22,3 +21,5 @@ Wanneer de app een match heeft voor mij, wil ik een pop-up krijgen als ik in de 
 # Requirements List
 * Like functie
 * Notificaties/micro-interactions 	
+
+![](https://github.com/christiaanbraun/matching_application_bloktech/blob/main/images/IMG_2973.jpg)
