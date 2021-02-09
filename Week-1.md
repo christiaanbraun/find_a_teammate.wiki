@@ -10,7 +10,7 @@ Vooral onderzoek gedaan naar hoe de terminal werkt. Hier zijn de gebruikte links
 Een webapplicatie waarin gebruikers mensen kunnen vinden om mee te gamen. Het zal zich specifiek richten op Gunfight, een game mode in Call of Duty, omdat het binnen deze game mode belangrijk is om een goede teammate te hebben 
 
 # Job Stories:
-Wanneer ik een persoon like en we zijn een match, wil ik dat meteen in het scherm zien, zodat ik diegene kan toevoegen en we kunnen gaan spelen.
+### Wanneer ik een persoon like en we zijn een match, wil ik dat meteen in het scherm zien, zodat ik diegene kan toevoegen en we kunnen gaan spelen.
 
 Wanneer ik een berichtje ontvang, wil ik een hiervan notificatie ontvangen, zodat ik kan antwoorden.
 
@@ -24,5 +24,5 @@ Wanneer ik opzoek ga naar een teamgenoot, wil ik een aantal filters kunnen toepa
 * Notificaties
 * Profiel
 
-# Wireflow v1
+# Wireflow v1 (outdated nieuwe komt eraan)
 ![](https://github.com/christiaanbraun/matching_application_bloktech/blob/main/images/IMG_2973.jpg)
