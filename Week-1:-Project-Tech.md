@@ -28,4 +28,4 @@ Wanneer ik opzoek ga naar een teamgenoot, wil ik een aantal filters kunnen toepa
 
 
 # Wireflow v1 (outdated nieuwe komt eraan)
-![](https://github.com/christiaanbraun/matching_application_bloktech/blob/main/images/IMG_2973.jpg)
+![](https://github.com/christiaanbraun/matching_application_bloktech/blob/main/images/screenflow.matchingapp.v2.png)
