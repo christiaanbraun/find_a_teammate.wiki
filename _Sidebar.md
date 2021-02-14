@@ -1,8 +1,8 @@
 ## Concept
-* [Ideas & Concept](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
-* [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
-* [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
-* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
+* [Ideeën en concept](https://github.com/christiaanbraun/find_a_teammate/wiki/Idee%C3%ABn-en-concept)
+* [Job Stories](https://github.com/christiaanbraun/find_a_teammate/wiki/Job-Stories)
+* [Requirements](https://github.com/christiaanbraun/find_a_teammate/wiki/Requirements-voor-gekozen-Job-Story)
+* [Wireflow](https://github.com/christiaanbraun/find_a_teammate/wiki/Wireflow)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
 
 ## Configuration
