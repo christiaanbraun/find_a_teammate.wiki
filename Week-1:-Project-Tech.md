@@ -27,5 +27,5 @@ Wanneer ik opzoek ga naar een teamgenoot, wil ik een aantal filters kunnen toepa
 
 
 
-# Wireflow v1 (outdated nieuwe komt eraan)
+# Wireflow 
 ![](https://github.com/christiaanbraun/matching_application_bloktech/blob/main/images/screenflow.matchingapp.v2.png)
