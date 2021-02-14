@@ -1,0 +1,1 @@
+Voor mijn matching feature wil ik een webapplicatie maken waarin gebruikers mensen kunnen vinden om mee te gamen. Het zal zich specifiek richten op Call of Duty. Ik speel dit zelf vaak en merk dat het leuker is om het samen te spelen. Het lijkt mij een goede manier om zoc teamgenoten te vinden.
