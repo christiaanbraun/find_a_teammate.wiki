@@ -6,7 +6,7 @@
 * [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
 
 ## Configuration
-* [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
+* [Git Strategy](https://github.com/christiaanbraun/find_a_teammate/wiki/Git-strategy)
 * [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
 * [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
 * [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
