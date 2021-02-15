@@ -4,4 +4,4 @@ Wanneer ik een berichtje ontvang, wil ik een hiervan notificatie ontvangen, zoda
 
 Wanneer ik een nep account/troll tegenkom, wil ik deze kunnen blokkeren/rapporteren, zodat dit account mij niet lastig valt.
 
-Wanneer ik opzoek ga naar een teamgenoot, wil ik een aantal filters kunnen toepassen, zodat ik alleen de gewenste spelers tegenkom.
+Wanneer ik een nieuw favoriet wapen heb, wil ik mijn profiel kunnen aanpassen, zodat mijn profiel up to date blijft.
