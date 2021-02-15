@@ -13,7 +13,7 @@
 * [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
 * [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
 ## Server-side
-* [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
+* [Templating engine](https://github.com/christiaanbraun/find_a_teammate/wiki/Templating-engine)
 * [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
 ## Client-side
 * [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
