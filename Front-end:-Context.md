@@ -1,7 +1,7 @@
 ## Wat is context?
 Context is de waarde van het ` this ` keyword. Het keyword refereert naar de functie waar hij bij hoort. Als je het aanroept in de globale console krijg je het window object terug omdat dit een globaal object is. 
 
-## Manieren om ` this ` the gebruiken
+### Manieren om ` this ` the gebruiken
 De waarde van ` this ` is dus afhankelijk van de plek waar het aangeroepen wordt. Er zijn verschillende manieren om ` this ` aan te roepen.
 
 ### 1 
