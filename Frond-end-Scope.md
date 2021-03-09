@@ -33,3 +33,6 @@ Scope wordt onder andere gebruikt om de veiligheid van de code te verbeteren. Di
 
 Daarnaast is bevorderd het scopen van je code de efficientie en helpt bij het opsporen van bugs.
 
+### Bron
+
+Ahmed, H. (2019, July 8). Understanding Scope in JavaScript. Scotch. https://scotch.io/tutorials/understanding-scope-in-javascript
