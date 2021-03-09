@@ -22,7 +22,7 @@
 * [Front-end: Progressive enhancement](https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Progressive-Enhancement-Findings)
 * [Front-end: Scope](https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Scope)
 * [Front-end: Context](https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Context)
-* [Front-end: Hoisting](https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Hoisting)
+* [Front-end: Hoisting](https://github.com/christiaanbraun/find_a_teammate/wiki/Frond-end:-Hoisting)
 * [Front-end: Closure](https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Closure)
 
 ## Meta 
