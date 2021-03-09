@@ -9,15 +9,15 @@ Er zijn twee soorten scopes
 ## Global scope
 Dit zijn alle elementen die buiten een functie gedeclareerd worden en dus door het hele document gebruikt kunnen worden. 
 ### Voorbeeld code
-// Deze var kan door alles gebruikt worden 
-var naam = Chris 
+```// Deze var kan door alles gebruikt worden 
+var naam = Chris``` 
 
 ## Local scope
 Dit zijn alle elementen die binnen een functie gedeclareerd worden en dus alleen door die functie gebruikt kunnen worden. 
 ### Voorbeeld code
-``` function someFunction() {
+```function someFunction() {
     // Local Scope #1
     function someOtherFunction() {
         // Local Scope #2
     }
-} ```
+}```
