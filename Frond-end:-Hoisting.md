@@ -37,3 +37,8 @@ var party;
 partyTime(); // Is it time yet? undefined
 var party = 'Hell Yeah';
 ```
+
+### Bronnen:
+javascripttutorial.net. (2020, April 30). JavaScript Hoisting Explained By Examples. JavaScript Tutorial. https://www.javascripttutorial.net/javascript-hoisting/
+
+Sandhu, S. (2020, October 18). What is Hoisting in JavaScript? - JavaScript in Plain English. Medium. https://javascript.plainenglish.io/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1
