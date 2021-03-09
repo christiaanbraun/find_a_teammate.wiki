@@ -51,3 +51,9 @@ function foo() {
 ``` 
 
 In dit voorbeeld wordt er expliciet een object vermeld en refereert ` this ` dus naar ` var obj `.
+
+### BONUS ARROW FUNCTIONS
+Arrow functions nemen de ` this ` binding over van de scope waar ze inzitten (Global of Local).
+
+### Bronnen: 
+Chawla, G. (2020, November 15). This in javascript. What is context of function in javascript. What is this keyword in javascript. | The Startup. Medium. https://medium.com/swlh/understanding-this-in-javascript-166164e7fa2b
