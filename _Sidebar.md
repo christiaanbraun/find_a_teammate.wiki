@@ -3,23 +3,29 @@
 * [Job Stories](https://github.com/christiaanbraun/find_a_teammate/wiki/Job-Stories)
 * [Requirements](https://github.com/christiaanbraun/find_a_teammate/wiki/Requirements-voor-gekozen-Job-Story)
 * [Wireflow](https://github.com/christiaanbraun/find_a_teammate/wiki/Wireflow)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+* [Design & Styling]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
 
 ## Configuration
 * [Git Strategy](https://github.com/christiaanbraun/find_a_teammate/wiki/Git-strategy)
-* [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
-* [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Text Editor]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Command Line]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Coding standards]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Linters]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Deployment]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
 ## Server-side
 * [Templating engine](https://github.com/christiaanbraun/find_a_teammate/wiki/Templating-engine)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Database structure]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [JavaScript concepts]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Component]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
+## Front-end 
+* [Front-end: Progressive enhancement]((https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Progressive-Enhancement-Findings)
+* [Front-end: Scope]((https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Scope)
+* [Front-end: Context]((https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Context)
+* [Front-end: Hoisting]((https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Hoisting)
+* [Front-end: Closure]((https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Closure)
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
+* [Feedback]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Progress]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
 * [Bronnen](https://github.com/christiaanbraun/find_a_teammate/wiki/Bronnen)
