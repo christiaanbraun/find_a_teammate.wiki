@@ -7,25 +7,25 @@
 
 ## Configuration
 * [Git Strategy](https://github.com/christiaanbraun/find_a_teammate/wiki/Git-strategy)
-* [Text Editor]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
-* [Command Line]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
-* [Coding standards]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
-* [Linters]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
-* [Deployment]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Text Editor](https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Command Line](https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Coding standards](https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Linters](https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Deployment](https://github.com/christiaanbraun/find_a_teammate/wiki/)
 ## Server-side
 * [Templating engine](https://github.com/christiaanbraun/find_a_teammate/wiki/Templating-engine)
-* [Database structure]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Database structure](https://github.com/christiaanbraun/find_a_teammate/wiki/)
 ## Client-side
-* [JavaScript concepts]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
-* [Component]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [JavaScript concepts](https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Component](https://github.com/christiaanbraun/find_a_teammate/wiki/)
 ## Front-end 
-* [Front-end: Progressive enhancement]((https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Progressive-Enhancement-Findings)
-* [Front-end: Scope]((https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Scope)
-* [Front-end: Context]((https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Context)
-* [Front-end: Hoisting]((https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Hoisting)
-* [Front-end: Closure]((https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Closure)
+* [Front-end: Progressive enhancement](https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Progressive-Enhancement-Findings)
+* [Front-end: Scope](https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Scope)
+* [Front-end: Context](https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Context)
+* [Front-end: Hoisting](https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Hoisting)
+* [Front-end: Closure](https://github.com/christiaanbraun/find_a_teammate/wiki/Front-end:-Closure)
 
 ## Meta 
-* [Feedback]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
-* [Progress]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Feedback](https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Progress](https://github.com/christiaanbraun/find_a_teammate/wiki/)
 * [Bronnen](https://github.com/christiaanbraun/find_a_teammate/wiki/Bronnen)
