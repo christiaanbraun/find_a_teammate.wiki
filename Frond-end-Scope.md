@@ -10,7 +10,7 @@ Er zijn twee soorten scopes
 Dit zijn alle elementen die buiten een functie gedeclareerd worden en dus door het hele document gebruikt kunnen worden. 
 ### Voorbeeld code
 ```// Deze var kan door alles gebruikt worden 
-var naam = Chris``` 
+var naam = Chris ``` 
 
 ## Local scope
 Dit zijn alle elementen die binnen een functie gedeclareerd worden en dus alleen door die functie gebruikt kunnen worden. 
@@ -20,4 +20,4 @@ Dit zijn alle elementen die binnen een functie gedeclareerd worden en dus alleen
     function someOtherFunction() {
         // Local Scope #2
     }
-}```
+} ```
