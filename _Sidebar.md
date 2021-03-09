@@ -3,7 +3,7 @@
 * [Job Stories](https://github.com/christiaanbraun/find_a_teammate/wiki/Job-Stories)
 * [Requirements](https://github.com/christiaanbraun/find_a_teammate/wiki/Requirements-voor-gekozen-Job-Story)
 * [Wireflow](https://github.com/christiaanbraun/find_a_teammate/wiki/Wireflow)
-* [Design & Styling]((https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Design & Styling](https://github.com/christiaanbraun/find_a_teammate/wiki/)
 
 ## Configuration
 * [Git Strategy](https://github.com/christiaanbraun/find_a_teammate/wiki/Git-strategy)
