@@ -1,4 +1,4 @@
-<img src="images/cod_mw_2019.png" alt="Captain Price" width="200"/>
+<img src="images/cod_mw_2019.png" alt="Captain Price" width="1000"/>
 
 ## Concept
 
