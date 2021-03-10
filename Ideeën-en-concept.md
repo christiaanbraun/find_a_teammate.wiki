@@ -1,4 +1,4 @@
-![Captain Price](./images/cod_mw_2019.png =100x200)
+<img src="images/cod_mw_2019.png" alt="Captain Price" width="200"/>
 
 ## Concept
 
