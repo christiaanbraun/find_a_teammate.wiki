@@ -1,6 +1,6 @@
 <img src="images/cod_mw_2019.png" alt="Captain Price" width="1000"/>
 
-[Bron van de afbeelding](https://github.com/cmda-bt/pt-course-20-21/blob/main/week-3.md)
+[Bron](https://cdn.wccftech.com/wp-content/uploads/2019/10/call-of-duty-modern-warfare-patch-1.05.png)
 
 ## Concept
 
