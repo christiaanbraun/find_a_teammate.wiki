@@ -14,7 +14,7 @@
 * [Deployment](https://github.com/christiaanbraun/find_a_teammate/wiki/)
 ## Server-side
 * [Templating engine](https://github.com/christiaanbraun/find_a_teammate/wiki/Templating-engine)
-* [Database structure](https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Database structure](https://github.com/christiaanbraun/find_a_teammate/wiki/Database-Structure)
 ## Client-side
 * [JavaScript concepts](https://github.com/christiaanbraun/find_a_teammate/wiki/)
 * [Component](https://github.com/christiaanbraun/find_a_teammate/wiki/)
