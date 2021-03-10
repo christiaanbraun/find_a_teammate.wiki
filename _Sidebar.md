@@ -7,7 +7,7 @@
 
 ## Configuration
 * [Git Strategy](https://github.com/christiaanbraun/find_a_teammate/wiki/Git-strategy)
-* [Text Editor](https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Text Editor](https://github.com/christiaanbraun/find_a_teammate/wiki/text-editor)
 * [Command Line](https://github.com/christiaanbraun/find_a_teammate/wiki/)
 * [Coding standards](https://github.com/christiaanbraun/find_a_teammate/wiki/)
 * [Linters](https://github.com/christiaanbraun/find_a_teammate/wiki/)
