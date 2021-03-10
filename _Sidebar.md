@@ -10,7 +10,7 @@
 * [Text Editor](https://github.com/christiaanbraun/find_a_teammate/wiki/text-editor)
 * [Command Line](https://github.com/christiaanbraun/find_a_teammate/wiki/Command-Line-Interface)
 * [Coding standards](https://github.com/christiaanbraun/find_a_teammate/wiki/)
-* [Linters](https://github.com/christiaanbraun/find_a_teammate/wiki/)
+* [Linters](https://github.com/christiaanbraun/find_a_teammate/wiki/Linters)
 * [Deployment](https://github.com/christiaanbraun/find_a_teammate/wiki/)
 ## Server-side
 * [Templating engine](https://github.com/christiaanbraun/find_a_teammate/wiki/Templating-engine)
