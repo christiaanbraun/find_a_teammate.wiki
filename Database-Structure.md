@@ -2,7 +2,7 @@
 
 Voor dit project maak ik gebruik van MongoDB. MongoDB is een NoSQL database, dit houdt in dat niet gebasseerd is op een tabelstructuur. De files die gebruikt worden zijn van het format BSON (wat erg op JSON lijkt) (GeeksforGeeks, 2020). Deze manier van opslaan biedt veel vrijheid aan de gebruiker omdat hij zelf de structuur van de database kan bepalen.
 
-<img src="images/db_structure" alt="De database structuur">
+<img src="images/db_structure.png" alt="De database structuur">
 
 Een visuele representatie van de opbouw van mijn database.
 
