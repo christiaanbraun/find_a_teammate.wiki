@@ -4,6 +4,7 @@ Het schrijven van duidelijke commit messages:
 Gebruikt een vaste stijl/template
 
 Een aantal regels voor het schrijven van een commit message (Beams, 2014):
+
 1. Scheid het onderwerp en de body met een lege regel
 2. Max 50 karakters in het onderwerp
 3. Gebruik hoofdletters in het onderwerp
@@ -12,8 +13,11 @@ Een aantal regels voor het schrijven van een commit message (Beams, 2014):
 
 # Git strategy
 
-Na onderzoek te hebben gedaan naar verschillende Workflow Strategies heb ik gekozen voor de GitLab Flow strategie. Dit houdt in dat ik elke week een aantal aanpassingen maak en deze dan wekelijks als nieuwe versie naar de main push. Ik denk dat dit een goede strategie is omdat ik zo altijd kan terug vallen op de vorige versie als er een bug in mijn nieuwe zit.
+Na onderzoek te hebben gedaan naar verschillende Workflow Strategies heb ik gekozen voor een branch strategie. Dit zal inhouden dat ik voor nieuwe features een branch aan zal maken. Ik kies voor deze strategie omdat:
 
+- Ik in verschillende branches veilig aan nieuwe features kan werken zonder de werkende code aan te passen.
+- Ik alleen aan het project werk en dus geen rekening hoef te houden met andere.
+- Ik zo altijd een backup heb naar de werkende code
 
 # Bronnen
 
