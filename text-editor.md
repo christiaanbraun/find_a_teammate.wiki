@@ -15,13 +15,13 @@ Bij het zoeken naar themas heb ik op een aantal dingen gelet. Zo vind ik het fij
 
 Overzichtelijk, clean, veel kleurtjes. Zeker geen slechte keuze als synthwave te heftig blijkt.
 
-!(One Dark Pro)[images/onedarkpro_theme.png]
+<img alt="One Dark Pro theme" src="images/onedarkpro_theme.png" witdh="1000"/>
 
 ### 2-[Synthwave](https://marketplace.visualstudio.com/items?itemName=RobbOwen.synthwave-vscode)
 
 Toen Danny zei dat er een synthwave thema bestond was ik eigenlijk al om, maar om niet te snel een beslissing te maken heb ik ook nog een ander thema uitgeprobeerd. Mijn keuze is uiteindelijk naar synthwave gegaan en ik heb geen spijt, ik bedoel kijk nou het is toch prachtig. De optie om tekst te laten gloeien heb ik overslagen omdat dit mij een beetje te heftig lijkt.
 
-!(Synthwave!)[images/synthwave_theme.png]
+<img alt="Synthwave theme" src="images/synthwave_theme.png" witdh="1000"/>
 
 ### Text editor settings
 
