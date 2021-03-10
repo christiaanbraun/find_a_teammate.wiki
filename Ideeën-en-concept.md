@@ -1,5 +1,6 @@
 <img src="images/cod_mw_2019.png" alt="Captain Price" width="1000"/>
-[Bron vand de afbeelding](https://github.com/cmda-bt/pt-course-20-21/blob/main/week-3.md)
+
+[Bron van de afbeelding](https://github.com/cmda-bt/pt-course-20-21/blob/main/week-3.md)
 
 ## Concept
 
