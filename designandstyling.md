@@ -3,8 +3,11 @@ Voor mijn applicatie zal ik de volgende kleuren gebruiken:
 <img src="images/stylesheet-01.png" alt="The colors used in this project" witdh="1000">
 
 <div align="left">
+
 Naast deze kleuren zal ik gebruik maken van het volgende font:
+
 <img src="images/stylesheet-02.png" alt="The font used in this project" witdh="200">
+
 </div>
 
 <div align="right">
