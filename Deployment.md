@@ -1,5 +1,7 @@
 ### DEPLOYMENT! Mijn kleine appje wordt groot en komt op het internet te staan.
 
+<img src="./images/heroku.png" alt="Heroku Logo" align="right"/>
+
 ## Heroku
 
 Danny raadde ons aan om Heroku te gebruiken voor het deployen van de app. Deze hosting service is een perfecte middenweg tussen simpel en uitgebreid. Het biedt genoeg functies om het spannend te maken maar niet genoeg om het eng te maken.
