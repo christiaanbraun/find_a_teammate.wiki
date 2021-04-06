@@ -1,6 +1,6 @@
 ### DEPLOYMENT! Mijn kleine appje wordt groot en komt op het internet te staan.
 
-<img src="./images/heroku.png" alt="Heroku Logo" width="300px" align="right"/>
+<img src="./images/heroku.png" alt="Heroku Logo" width="250px" align="right"/>
 
 ## Heroku
 
