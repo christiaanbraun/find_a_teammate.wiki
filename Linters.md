@@ -10,12 +10,6 @@ Slant maakt een mooi overzicht van de pros en cons van ESLint (2021).
 
 Pros:
 
-<div align="right" display="inline">
-
-[Bron](https://seeklogo.com/images/E/eslint-logo-4B5C528034-seeklogo.com.png)
-
-</div>
-
 - ES6 Support
 - Custom regels
 - Veel plugins
@@ -26,19 +20,13 @@ Cons:
 - Instellen kan lastig zijn omdat er zoveel te customizen is
 - Documentatie mist soms wat dingen
 
-<img src="images/jslintbetter.png" alt="The JSLint logo" align="right" width="220px">
+<img src="images/jslint2.png" alt="The JSLint logo" align="right" width="220px">
 
 ### JSLint
 
 Op sitepoint vind ik een overzicht van verschillende linters, hiertussen staat JSLint. Hier volgen de pros en cons volgens Hartikainen (2015).
 
 Pros:
-
-<div align="right" display="inline">
-
-[Bron](http://plugins.netbeans.org/data/images/1322663515_JSLInt-little1.png)
-
-</div>
 
 - JSLint is ready out of the box, geen config nodig
 
@@ -56,12 +44,6 @@ Cons:
 Hartikainen geeft ook een overzicht van JSHint.
 
 Pros:
-
-<div align="right" display="inline">
-
-[Bron](https://i.pinimg.com/originals/f9/2b/28/f92b281193c17a4cf1bf1e3183a67444.png)
-
-</div>
 
 - Meeste settings kunnen aangepast worden
 - Config file is aanwezig
@@ -103,3 +85,9 @@ Bellairs, R. (2019, March 19). What Is Lint Code? And Why Is Linting Important? 
 Hartikainen, J. (2015, March 15). A Comparison of JavaScript Linting Tools - SitePoint. Sitepoint. https://www.sitepoint.com/comparison-javascript-linting-tools/
 
 Slant. (2021, March 14). Slant - 6 Best JavaScript linting tools as of 2021. https://www.slant.co/topics/2411/%7Ebest-javascript-linting-tools
+
+### Afbeeldingen:
+
+[ESLint](https://seeklogo.com/images/E/eslint-logo-4B5C528034-seeklogo.com.png)
+[JSLint](http://plugins.netbeans.org/data/images/1322663515_JSLInt-little1.png)
+[JSHint](https://jshint.com/res/jshint-dark.png)
