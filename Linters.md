@@ -1,9 +1,61 @@
-### ESLint voor JavaScript
+### Verschillende JavaScript linters
+
+Voor dit project zal ik voornamelijk JavaScript schrijven dus zoek ik een prettige linter voor deze taal.
+
+### ESLint
+
+Slant maakt een mooi overzicht van de pros en cons van ESLint (2021).
+
+Pros:
+
+- ES6 Support
+- Custom regels
+- Veel plugins
+- Gedetailleerde errors
+
+Cons:
+
+- Instellen kan lastig zijn omdat er zoveel te customizen is
+- Documentatie mist soms wat dingen
+
+### JSLint
+
+Op sitepoint vind ik een overzicht van verschillende linters, hiertussen staat JSLint. Hier volgen de pros en cons volgens Hartikainen (2015).
+
+Pros:
+
+- JSLint is ready out of the box, geen config nodig
+
+Cons:
+
+- Er is geen config file
+- Gelimiteerde config opties
+- Geen custom regels
+- Lastig te zien welke regel welke error veroorzaakt
+
+### JSHint
+
+Hartikainen geeft ook een overzicht van JSHint.
+
+Pros:
+
+- Meeste settings kunnen aangepast worden
+- Config file is aanwezig
+- Basic ES6 support
+- Out the box support voor jQuery, QUnit, NoteJS, etc.
+
+Cons:
+
+- Lastig te zien welke regel welke error veroorkzaakt
+- Geen custom rules
+
+### Mijn keuze
 
 Ik kies voor ESLint omdat:
 
 - Er veel tutorials over zijn
-- Wes Bos gebruikt het
+- Er een custom regelset gebruikt kan worden (Ik gebruik die van WesBos).
+- De errors zijn overzichtelijk
 - Het 13 miljoen keer gedownload is :O
 
 > "Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool (otherwise known as linter). A lint tool is a basic static code analyzer."
