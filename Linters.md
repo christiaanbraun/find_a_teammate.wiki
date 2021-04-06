@@ -4,7 +4,7 @@ Voor dit project zal ik voornamelijk JavaScript schrijven dus zoek ik een pretti
 
 <img src="images/eslint.png" alt="The ESLint logo" align="right">
 
-### ESLint
+## ESLint
 
 Slant maakt een mooi overzicht van de pros en cons van ESLint (2021).
 
@@ -22,7 +22,7 @@ Cons:
 
 <img src="images/jslintbetter.png" alt="The JSLint logo" align="right" width="220px">
 
-### JSLint
+## JSLint
 
 Op sitepoint vind ik een overzicht van verschillende linters, hiertussen staat JSLint. Hier volgen de pros en cons volgens Hartikainen (2015).
 
@@ -39,7 +39,7 @@ Cons:
 
 <img src="images/jshint.png" alt="The JSHint logo" align="right" width="220px">
 
-### JSHint
+## JSHint
 
 Hartikainen geeft ook een overzicht van JSHint.
 
