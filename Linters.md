@@ -20,7 +20,7 @@ Cons:
 - Instellen kan lastig zijn omdat er zoveel te customizen is
 - Documentatie mist soms wat dingen
 
-<img src="images/jslint2.png" alt="The JSLint logo" align="right" width="220px">
+<img src="images/jslintbetter.png" alt="The JSLint logo" align="right" width="220px">
 
 ### JSLint
 
