@@ -23,6 +23,16 @@ Toen Danny zei dat er een synthwave thema bestond was ik eigenlijk al om, maar o
 
 <img alt="Synthwave theme" src="images/synthwave_theme.png" witdh="1000"/>
 
-### Text editor settings
+<img src="./resources/gitgraph.png" alt="A graph of all branches" align="right"/>
+
+## Extensies
+
+Om het leven als Developer makkelijker te maken zijn er miljoenen extensies ik heb een paar handige gekozen om te installeren.
+
+- **Auto Close Tag**: De naam zegt het eigenlijk al, wanneer je een tag maakt in HTML wordt deze automatisch gesloten. Stel dat ik een `<p>` open komt er automatisch een ` </p>` achter.
+- **Auto Rename Tag**: Als ik de naam van de bovenstaande `<p>` verander in `<div>` wordt de closing tag ook automatisch veranderd.
+- **Git Graph**: Deze extensie laat een grafiek zien van je gemaakte branches, zie afbeelding rechts.
+
+## Text editor settings
 
 Tot nu toe ben ik een beetje overweldigd door het grote aantal settings. Het vergroten van de font-size en aanzetten van word wrap leken mij echter geen slecht idee. Ik begin het navigeren binnen de settings door te krijgen (de .json file) maar ben het is een overload aan info. Als ik ooit ergens tegen aanloop zoek ik het in de settings en pas ik het aan.

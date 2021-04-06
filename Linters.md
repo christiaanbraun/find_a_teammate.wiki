@@ -1,4 +1,4 @@
-### Verschillende JavaScript linters
+## Verschillende JavaScript linters
 
 Voor dit project zal ik voornamelijk JavaScript schrijven dus zoek ik een prettige linter voor deze taal.
 
@@ -49,7 +49,7 @@ Cons:
 - Lastig te zien welke regel welke error veroorkzaakt
 - Geen custom rules
 
-### Mijn keuze
+## Mijn keuze
 
 Ik kies voor ESLint omdat:
 
