@@ -20,7 +20,7 @@ Cons:
 - Instellen kan lastig zijn omdat er zoveel te customizen is
 - Documentatie mist soms wat dingen
 
-<img src="images/jslint.png" alt="The JSLint logo" align="right">
+<img src="images/jslint.png" alt="The JSLint logo" align="right" width="220px">
 
 ### JSLint
 
@@ -37,7 +37,7 @@ Cons:
 - Geen custom regels
 - Lastig te zien welke regel welke error veroorzaakt
 
-<img src="images/jshint.png" alt="The JSHint logo" align="right">
+<img src="images/jshint.png" alt="The JSHint logo" align="right" width="220px">
 
 ### JSHint
 
