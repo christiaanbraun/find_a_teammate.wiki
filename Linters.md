@@ -2,6 +2,8 @@
 
 Voor dit project zal ik voornamelijk JavaScript schrijven dus zoek ik een prettige linter voor deze taal.
 
+<img src="images/eslint.png" alt="The ESLint logo" align="right">
+
 ### ESLint
 
 Slant maakt een mooi overzicht van de pros en cons van ESLint (2021).
@@ -18,6 +20,8 @@ Cons:
 - Instellen kan lastig zijn omdat er zoveel te customizen is
 - Documentatie mist soms wat dingen
 
+<img src="images/jslint.png" alt="The JSLint logo" align="right">
+
 ### JSLint
 
 Op sitepoint vind ik een overzicht van verschillende linters, hiertussen staat JSLint. Hier volgen de pros en cons volgens Hartikainen (2015).
@@ -32,6 +36,8 @@ Cons:
 - Gelimiteerde config opties
 - Geen custom regels
 - Lastig te zien welke regel welke error veroorzaakt
+
+<img src="images/jshint.png" alt="The JSHint logo" align="right">
 
 ### JSHint
 

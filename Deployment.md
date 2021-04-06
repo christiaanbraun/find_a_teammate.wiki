@@ -1,4 +1,9 @@
 <img src="./images/heroku.png" alt="Heroku Logo" width="250px" align="right"/>
+<div align="right">
+
+[Bron](https://pbs.twimg.com/profile_images/689189555765784576/3wgIDj3j.png)
+
+</div>
 
 ### DEPLOYMENT! Mijn kleine appje wordt groot en komt op het internet te staan.
 
