@@ -89,5 +89,7 @@ Slant. (2021, March 14). Slant - 6 Best JavaScript linting tools as of 2021. htt
 ### Afbeeldingen:
 
 [ESLint](https://seeklogo.com/images/E/eslint-logo-4B5C528034-seeklogo.com.png)
+
 [JSLint](http://plugins.netbeans.org/data/images/1322663515_JSLInt-little1.png)
+
 [JSHint](https://jshint.com/res/jshint-dark.png)
