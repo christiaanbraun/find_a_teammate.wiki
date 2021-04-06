@@ -3,6 +3,7 @@
 Voor dit project zal ik voornamelijk JavaScript schrijven dus zoek ik een prettige linter voor deze taal.
 
 <img src="images/eslint.png" alt="The ESLint logo" align="right">
+
 <div align="right">
 
 [Bron](https://seeklogo.com/images/E/eslint-logo-4B5C528034-seeklogo.com.png)
@@ -26,6 +27,7 @@ Cons:
 - Documentatie mist soms wat dingen
 
 <img src="images/jslintbetter.png" alt="The JSLint logo" align="right" width="220px">
+
 <div align="right">
 
 [Bron](http://plugins.netbeans.org/data/images/1322663515_JSLInt-little1.png)
@@ -48,6 +50,7 @@ Cons:
 - Lastig te zien welke regel welke error veroorzaakt
 
 <img src="images/jshint.png" alt="The JSHint logo" align="right" width="220px">
+
 <div align="right">
 
 [Bron](https://i.pinimg.com/originals/f9/2b/28/f92b281193c17a4cf1bf1e3183a67444.png)
