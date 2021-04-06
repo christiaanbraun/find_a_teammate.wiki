@@ -23,7 +23,7 @@ Toen Danny zei dat er een synthwave thema bestond was ik eigenlijk al om, maar o
 
 <img alt="Synthwave theme" src="images/synthwave_theme.png" witdh="1000"/>
 
-<img src="./resources/gitgraph.png" alt="A graph of all branches" align="right"/>
+<img src="./images/gitgraph.png" alt="A graph of all branches" align="right"/>
 
 ## Extensies
 
