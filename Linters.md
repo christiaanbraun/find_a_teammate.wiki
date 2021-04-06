@@ -6,15 +6,15 @@ Voor dit project zal ik voornamelijk JavaScript schrijven dus zoek ik een pretti
 
 ### ESLint
 
+Slant maakt een mooi overzicht van de pros en cons van ESLint (2021).
+
+Pros:
+
 <div align="right">
 
 [Bron](https://seeklogo.com/images/E/eslint-logo-4B5C528034-seeklogo.com.png)
 
 </div>
-
-Slant maakt een mooi overzicht van de pros en cons van ESLint (2021).
-
-Pros:
 
 - ES6 Support
 - Custom regels
@@ -30,15 +30,15 @@ Cons:
 
 ### JSLint
 
+Op sitepoint vind ik een overzicht van verschillende linters, hiertussen staat JSLint. Hier volgen de pros en cons volgens Hartikainen (2015).
+
+Pros:
+
 <div align="right">
 
 [Bron](http://plugins.netbeans.org/data/images/1322663515_JSLInt-little1.png)
 
 </div>
-
-Op sitepoint vind ik een overzicht van verschillende linters, hiertussen staat JSLint. Hier volgen de pros en cons volgens Hartikainen (2015).
-
-Pros:
 
 - JSLint is ready out of the box, geen config nodig
 
@@ -53,15 +53,15 @@ Cons:
 
 ### JSHint
 
+Hartikainen geeft ook een overzicht van JSHint.
+
+Pros:
+
 <div align="right">
 
 [Bron](https://i.pinimg.com/originals/f9/2b/28/f92b281193c17a4cf1bf1e3183a67444.png)
 
 </div>
-
-Hartikainen geeft ook een overzicht van JSHint.
-
-Pros:
 
 - Meeste settings kunnen aangepast worden
 - Config file is aanwezig
