@@ -10,7 +10,7 @@ Slant maakt een mooi overzicht van de pros en cons van ESLint (2021).
 
 Pros:
 
-<div align="right">
+<div align="right" display="inline">
 
 [Bron](https://seeklogo.com/images/E/eslint-logo-4B5C528034-seeklogo.com.png)
 
@@ -34,7 +34,7 @@ Op sitepoint vind ik een overzicht van verschillende linters, hiertussen staat J
 
 Pros:
 
-<div align="right">
+<div align="right" display="inline">
 
 [Bron](http://plugins.netbeans.org/data/images/1322663515_JSLInt-little1.png)
 
@@ -57,7 +57,7 @@ Hartikainen geeft ook een overzicht van JSHint.
 
 Pros:
 
-<div align="right">
+<div align="right" display="inline">
 
 [Bron](https://i.pinimg.com/originals/f9/2b/28/f92b281193c17a4cf1bf1e3183a67444.png)
 
