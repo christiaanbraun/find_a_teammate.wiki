@@ -75,3 +75,7 @@ Alhoewel ik nog niet (echt)bezig ben met het schrijven van CSS leek het mij toch
 ## Bronnen:
 
 Bellairs, R. (2019, March 19). What Is Lint Code? And Why Is Linting Important? Perforce Software. https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important
+
+Hartikainen, J. (2015, March 15). A Comparison of JavaScript Linting Tools - SitePoint. Sitepoint. https://www.sitepoint.com/comparison-javascript-linting-tools/
+
+Slant. (2021, March 14). Slant - 6 Best JavaScript linting tools as of 2021. https://www.slant.co/topics/2411/%7Ebest-javascript-linting-tools

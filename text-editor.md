@@ -27,7 +27,7 @@ Toen Danny zei dat er een synthwave thema bestond was ik eigenlijk al om, maar o
 
 ## Extensies
 
-Om het leven als Developer makkelijker te maken zijn er miljoenen extensies ik heb een paar handige gekozen om te installeren.
+Om het leven als developer makkelijker te maken zijn er miljoenen extensies ik heb een paar handige gekozen om te installeren.
 
 - **Auto Close Tag**: De naam zegt het eigenlijk al, wanneer je een tag maakt in HTML wordt deze automatisch gesloten. Stel dat ik een `<p>` open komt er automatisch een ` </p>` achter.
 - **Auto Rename Tag**: Als ik de naam van de bovenstaande `<p>` verander in `<div>` wordt de closing tag ook automatisch veranderd.
